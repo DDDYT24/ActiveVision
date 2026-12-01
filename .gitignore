@@ -1,0 +1,19 @@
+# Build output
+build/
+out/
+vision/build/
+firmware/build/
+vcpkg_installed/
+firmware/sdkconfig.old
+firmware/managed_components/
+
+# Editors and OS
+.vscode/
+.vs/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+.venv/
